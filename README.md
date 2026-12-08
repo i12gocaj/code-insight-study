@@ -8,7 +8,7 @@
 
 Code Insight, la IA de VirusTotal, a veces no está de acuerdo con ningún antivirus. Entre diciembre de 2025 y octubre de 2026 llamó maliciosos a 1,37 millones de ficheros que ningún motor detectaba, e inofensivos a 185.502 que detectaban diez o más. Este repositorio mide quién tiene razón en esos desacuerdos, por qué se equivoca Code Insight y qué arreglos baratos lo corregirían.
 
-La idea fue de José Luis Sánchez Martínez (Joseliyo), que lo propuso en clase.
+La idea fue de José Luis Sánchez Martínez (Joseliyo), de VirusTotal, que lo propuso en una clase del [Diploma de Experto en Ingeniería Inversa e Inteligencia Malware](https://www.nics.uma.es/Titulo-Experto-Malware) de la Universidad de Málaga y VirusTotal. Como trabajo previo de VirusTotal, ver [Reversing at Scale: AI-Powered Malware Detection for Apple's Binaries](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html) (noviembre de 2025), que mide lo que Code Insight encuentra; este estudio mide cuánto se equivoca.
 
 - **El informe**, corto y visual: [PDF](informe/informe.pdf).
 - **El informe técnico**, con consultas, muestreo, medición del juez, resultados y limitaciones: [PDF](informe/informe-tecnico.pdf).
