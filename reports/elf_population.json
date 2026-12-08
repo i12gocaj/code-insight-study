@@ -1,0 +1,10 @@
+{
+ "population": 1167734,
+ "elf": 626670,
+ "elf_libaot": 511365,
+ "elf_dllso": 497083,
+ "libaot_0av_any": 4822662,
+ "libaot_0av_ci_malicious": 502422,
+ "libaot_0av_ci_suspicious": 915527,
+ "libaot_0av_ci_benign": 1377919
+}

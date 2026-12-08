@@ -1,0 +1,131 @@
+{
+ "n_source": {
+  "val_fp": 600,
+  "val_pdf_ben": 150,
+  "val_inv": 120
+ },
+ "rules": [
+  {
+   "source": "val_fp",
+   "rule": "libaot",
+   "kind": "suppress",
+   "n_tested": 600,
+   "n_matched": 30,
+   "match_rate": 0.05,
+   "k": 30,
+   "precision": 1.0,
+   "ci": [
+    0.8864829086095221,
+    1.0
+   ],
+   "labels": {
+    "benign": 30
+   },
+   "in_sample_precision": 1.0,
+   "in_sample_n": 73
+  },
+  {
+   "source": "val_fp",
+   "rule": "consistency",
+   "kind": "suppress",
+   "n_tested": 600,
+   "n_matched": 64,
+   "match_rate": 0.10666666666666667,
+   "k": 62,
+   "precision": 0.96875,
+   "ci": [
+    0.8930250611770575,
+    0.9913880422874833
+   ],
+   "labels": {
+    "benign": 62,
+    "pua_grayware": 1,
+    "dual_use_hacktool": 1
+   },
+   "in_sample_precision": 0.9290322580645162,
+   "in_sample_n": 155
+  },
+  {
+   "source": "val_fp",
+   "rule": "consistency_loose",
+   "kind": "suppress",
+   "n_tested": 600,
+   "n_matched": 155,
+   "match_rate": 0.25833333333333336,
+   "k": 129,
+   "precision": 0.832258064516129,
+   "ci": [
+    0.7655629879511102,
+    0.8828817519658888
+   ],
+   "labels": {
+    "benign": 129,
+    "pua_grayware": 14,
+    "dual_use_hacktool": 8,
+    "malicious": 4
+   },
+   "in_sample_precision": 0.8764044943820225,
+   "in_sample_n": 356
+  },
+  {
+   "source": "val_inv",
+   "rule": "pdf_link_only",
+   "kind": "flag",
+   "n_tested": 60,
+   "n_matched": 34,
+   "match_rate": 0.5666666666666667,
+   "k": 33,
+   "precision": 0.9705882352941176,
+   "ci": [
+    0.8508409778365519,
+    0.9947892280744034
+   ],
+   "labels": {
+    "malicious": 33,
+    "benign": 1
+   },
+   "in_sample_precision": 0.9661016949152542,
+   "in_sample_n": 59
+  },
+  {
+   "source": "val_inv",
+   "rule": "elf_arch",
+   "kind": "flag",
+   "n_tested": 60,
+   "n_matched": 13,
+   "match_rate": 0.21666666666666667,
+   "k": 13,
+   "precision": 1.0,
+   "ci": [
+    0.7718981569447083,
+    1.0
+   ],
+   "labels": {
+    "malicious": 13
+   },
+   "in_sample_precision": 1.0,
+   "in_sample_n": 32
+  },
+  {
+   "source": "val_pdf_ben",
+   "rule": "pdf_link_only",
+   "kind": "false_alarm",
+   "n_tested": 150,
+   "n_matched": 0,
+   "match_rate": 0.0,
+   "k": 0,
+   "precision": null,
+   "ci": null,
+   "labels": {}
+  }
+ ],
+ "readings": {
+  "malicious": 445,
+  "mixed": 91,
+  "benign": 64
+ },
+ "libaot_share_elf": [
+  30,
+  40
+ ]
+}

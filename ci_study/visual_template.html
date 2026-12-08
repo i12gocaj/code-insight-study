@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Insight frente a antivirus</title>
+<meta name="claude:search" content="Informe de un estudio sobre los veredictos de Code Insight, la IA de VirusTotal, cuando no coinciden con los antivirus. Una página de lectura con un gráfico de cuadrados, barras horizontales y una tabla de arreglos propuestos. Parecido a un informe de un servicio de estudios o a una pieza de datos de un periódico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an analyst's findings, plain and calm, written for anyone
+   IDEA a printed planning-office brief: stone paper, black ink, one brick red for every Code Insight mistake
+   PICTURE 100 squares, one per file, showing how many alarms without antivirus support are wrong
+   COLOUR stone ground, black ink, brick red for errors, warm grey for doubtful, white panels
+   TYPE Schibsted Grotesk throughout, weight carries hierarchy
+   LAYOUT title across the top, squares left with three figures right; sections as full-width bands, two columns each, stacking under 760px */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#201d1a);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#57524b,#a8a198);--rule:light-dark(#cfcac2,#3a3530);--brick:light-dark(#c8371e,#e2583d);--grey:light-dark(#b9b2a8,#5e5850);--track:light-dark(#efece7,#2a2622)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.panel{background:var(--panel)}
+h1{font-size:clamp(32px,4.6vw,54px);line-height:1.05;letter-spacing:-.02em;font-weight:700;margin:0 0 20px;max-width:20ch;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.015em;font-weight:700;margin:0 0 14px;max-width:26ch;text-wrap:balance}
+h3{font-size:17px;font-weight:600;margin:0 0 14px}
+p{margin:0 0 14px;max-width:62ch}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:52ch;margin-bottom:clamp(28px,4vw,48px)}
+a{color:inherit;text-underline-offset:3px}
+b{font-weight:600}
+.e{background:var(--brick)}
+.a{background:var(--ink)}
+.g{background:var(--grey)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.waffle{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(3px,.5vw,6px);width:100%;max-width:470px}
+.waffle i{aspect-ratio:1;border-radius:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 0;font-size:15px;color:var(--soft)}
+.key span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.key i{width:12px;height:12px;border-radius:2px;display:inline-block}
+.figs{display:grid;gap:clamp(20px,3vw,32px)}
+.fig1{border-top:1px solid var(--rule);padding-top:14px}
+.fig1 strong{display:block;font-size:clamp(36px,4.4vw,56px);line-height:1;font-weight:700;letter-spacing:-.02em;margin-bottom:6px;white-space:nowrap}
+.fig1 strong.r{color:var(--brick)}
+.fig1 span{color:var(--soft);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(20px,3vw,36px)}
+.bars{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.6em;gap:12px;align-items:center;font-size:15px}
+.row .lab{line-height:1.25}
+.row .val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.track{height:14px;background:var(--track);border-radius:2px;overflow:hidden}
+.track span{display:block;height:100%}
+.stack-bar{display:flex;height:22px;border-radius:2px;overflow:hidden}
+.stack-bar span{display:block;height:100%}
+.steps .track{height:26px}
+.steps .row{grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.6em}
+.steps .row:last-child .val{color:var(--brick)}
+.note{font-size:15px;color:var(--soft);margin-top:16px}
+.scroll{overflow-x:auto;margin-top:clamp(24px,3vw,40px)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{font-weight:600;text-align:left;font-size:14px;color:var(--soft);padding:0 12px 10px 0;border-bottom:1px solid var(--ink);vertical-align:bottom}
+td{padding:14px 12px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.n{font-weight:600}
+ul{margin:0;padding-left:1.1em;max-width:62ch}
+li{margin-bottom:8px}
+footer{font-size:15px;color:var(--soft)}
+footer p{max-width:80ch}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.waffle{max-width:420px}}
+@media(max-width:600px){body{font-size:16px}.row,.steps .row{grid-template-columns:minmax(0,1fr) 4.2em;row-gap:6px}.row .lab{grid-column:1/-1}table{font-size:14px}thead{display:none}tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}td{border:0;padding:3px 0}td.n{display:flex;justify-content:space-between;text-align:left}td.n::before{content:attr(data-l);font-weight:400;color:var(--soft)}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>Cuando Code Insight da una alarma que ningún antivirus confirma, se equivoca {{FP_N}} de cada 100 veces</h1>
+  <p class="lede">Code Insight, la IA de VirusTotal, llama maliciosos a {{N_FP}} de ficheros que ningún antivirus detecta. Miramos de cerca una muestra de ellos para ver quién tenía razón.</p>
+  <div class="hero">
+   <div>
+    {{WAFFLE}}
+    <div class="key"><span><i class="e"></i>Inofensivos: Code Insight se equivoca ({{FP_RATE}})</span><span><i class="a"></i>Malware de verdad ({{TP}})</span><span><i class="g"></i>Dudosos ({{GRAY}})</span></div>
+   </div>
+   <div class="figs">
+    <div class="fig1"><strong class="r">{{LIB_SHARE}}</strong><span>de esos errores desaparecerían reconociendo un solo tipo de librería de Android.</span></div>
+    <div class="fig1"><strong>{{BEFORE}} → {{AFTER}}</strong><span>de acierto en estas alarmas con dos arreglos sencillos.</span></div>
+    <div class="fig1"><strong>{{TOP_BUCKET}}</strong><span>de las veces tienen razón los antivirus cuando 40 o más dicen malicioso y Code Insight dice inofensivo.</span></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="band panel">
+ <div class="wrap">
+  <h2>El {{ELF_SHARE}} de las falsas alarmas son binarios de Linux y Android</h2>
+  <p>Sobre todo librerías <b>libaot</b>, el código .NET que llevan compilado muchas apps de Android. Son legítimas, aparecen por cientos de miles y Code Insight las toma por malware.</p>
+  <div class="two">
+   <div><h3>Falsas alarmas por tipo de fichero</h3>{{WHERE}}</div>
+   <div><h3>Por qué se equivoca</h3>{{WHY}}</div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>En el sentido contrario, el fallo es que no ve la carga maliciosa</h2>
+  <p>Hay {{INV_N}} ficheros que Code Insight llama inofensivos y que 10 o más antivirus detectan. Ahí los antivirus aciertan más cuantos más son: del {{LOW_BUCKET}} con pocos motores al {{TOP_BUCKET}} con 40 o más. Su explicación casi nunca menciona nada malicioso: no lo vio. Estaba cifrado, en una parte del fichero que no leyó o dentro de un binario que no llegó a entender.</p>
+  <div class="two">
+   <div>
+    <h3>Quién acierta, según cuántos antivirus lo detectan</h3>
+    <div class="bars">{{INV_ROWS}}</div>
+    <div class="key"><span><i class="e"></i>Era malware: Code Insight se equivoca</span><span><i class="a"></i>Era inofensivo</span><span><i class="g"></i>Dudoso</span></div>
+   </div>
+   <div><h3>Por qué no lo vio</h3>{{FN_WHY}}</div>
+  </div>
+ </div>
+</section>
+
+<section class="band panel">
+ <div class="wrap">
+  <h2>Dos arreglos sencillos subirían su acierto del {{BEFORE}} al {{AFTER}}</h2>
+  <p>Acierto de Code Insight en las alarmas que ningún antivirus confirma:</p>
+  <div class="bars steps">{{STEPS}}</div>
+  <div class="scroll">
+   <table>
+    <thead><tr><th>Arreglo</th><th>Efecto</th><th class="n">Acierta al saltar</th><th class="n">En ficheros nuevos</th></tr></thead>
+    <tbody>{{FIX_ROWS}}</tbody>
+   </table>
+  </div>
+  <p class="note">Cada regla se probó después con ficheros que no se habían usado para diseñarla, y aguantó. La del PDF no saltó en ninguno de {{FA_N}} PDF legítimos.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Cuánto fiarse</h2>
+  <div class="two">
+   <div>
+    <p>Quien decide si cada fichero era malicioso es otro modelo de IA, que no ve qué dijeron Code Insight ni los antivirus. Lo pusimos a prueba con {{N_GOLD}} ficheros de veredicto conocido: no llamó malicioso a ninguno de los {{NEG_N}} legítimos, y reconoció el {{SE_STRICT}} del malware clasificado.</p>
+    {{PE_LINE}}
+   </div>
+   <div>
+    <p>Teniendo en cuenta esos fallos del juez, Code Insight acierta el {{CORR_FP}} de las alarmas sin antivirus. En el sentido contrario, los antivirus llevan razón {{INV_RANGE}} de las veces; el {{PE_SHARE}} de esos ficheros son programas de Windows, donde el juez ve menos.</p>
+    <ul>
+     <li>No hay revisión humana.</li>
+     <li>Ficheros vistos por primera vez entre diciembre de 2025 y octubre de 2026.</li>
+     <li>No cubre los casos con 1 a 9 antivirus.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band panel">
+ <div class="wrap">
+  <p>{{N_FP_S}} ficheros del primer grupo y {{N_INV_S}} del segundo, elegidos al azar por tipo de fichero y pesados según cuántos hay de cada tipo. Solo análisis estático: ningún fichero se ejecutó. El juez se midió con {{N_GOLD}} ficheros de veredicto conocido y las reglas se validaron con {{N_VAL}} ficheros nuevos. Diciembre de 2026.</p>
+ </div>
+</footer>
+
+</body>
+</html>

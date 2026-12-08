@@ -1,0 +1,1810 @@
+{
+ "study": "fp",
+ "global": {
+  "TP": {
+   "estimate": 0.38412557715745554,
+   "lo": 0.34966393463299195,
+   "hi": 0.41858721968191914
+  },
+  "FP": {
+   "estimate": 0.5748768340130315,
+   "lo": 0.5393304487875821,
+   "hi": 0.6104232192384809
+  },
+  "GRAY": {
+   "estimate": 0.04099758882951297,
+   "lo": 0.023560029134367288,
+   "hi": 0.05843514852465864
+  },
+  "INDET": {
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.01111790951038279
+  },
+  "N_population": 1365312,
+  "n_sample": 1500
+ },
+ "strata": [
+  {
+   "stratum": "elf",
+   "N_est": 646365,
+   "n": 100,
+   "TP": 11,
+   "TP_rate": 0.11,
+   "TP_lo": 0.06254131955225126,
+   "TP_hi": 0.18631463027903022,
+   "FP": 88,
+   "FP_rate": 0.88,
+   "FP_lo": 0.8018773199709163,
+   "FP_hi": 0.9300066263473222,
+   "GRAY": 1,
+   "GRAY_rate": 0.01,
+   "GRAY_lo": 0.0017673865655472645,
+   "GRAY_hi": 0.0544875247609346,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "pdf",
+   "N_est": 415329,
+   "n": 100,
+   "TP": 94,
+   "TP_rate": 0.94,
+   "TP_lo": 0.8752303146877748,
+   "TP_hi": 0.9722142547333433,
+   "FP": 5,
+   "FP_rate": 0.05,
+   "FP_lo": 0.02154336145631356,
+   "FP_hi": 0.11175196527208817,
+   "GRAY": 1,
+   "GRAY_rate": 0.01,
+   "GRAY_lo": 0.0017673865655472645,
+   "GRAY_hi": 0.0544875247609346,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "python",
+   "N_est": 156142,
+   "n": 100,
+   "TP": 13,
+   "TP_rate": 0.13,
+   "TP_lo": 0.07757093858414264,
+   "TP_hi": 0.20980521894809878,
+   "FP": 73,
+   "FP_rate": 0.73,
+   "FP_lo": 0.6356769977376873,
+   "FP_hi": 0.8073053908233518,
+   "GRAY": 14,
+   "GRAY_rate": 0.14,
+   "GRAY_lo": 0.08526265754464905,
+   "GRAY_hi": 0.22137360383807236,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "macho",
+   "N_est": 39939,
+   "n": 100,
+   "TP": 1,
+   "TP_rate": 0.01,
+   "TP_lo": 0.0017673865655472645,
+   "TP_hi": 0.0544875247609346,
+   "FP": 90,
+   "FP_rate": 0.9,
+   "FP_lo": 0.8256326956323347,
+   "FP_hi": 0.9447714583868639,
+   "GRAY": 9,
+   "GRAY_rate": 0.09,
+   "GRAY_lo": 0.04807199516388488,
+   "GRAY_hi": 0.16226374696643667,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "lnk",
+   "N_est": 26810,
+   "n": 100,
+   "TP": 63,
+   "TP_rate": 0.63,
+   "TP_lo": 0.5322034757513312,
+   "TP_hi": 0.7181778743049083,
+   "FP": 24,
+   "FP_rate": 0.24,
+   "FP_lo": 0.16691211265459965,
+   "FP_hi": 0.3323251872329213,
+   "GRAY": 13,
+   "GRAY_rate": 0.13,
+   "GRAY_lo": 0.07757093858414264,
+   "GRAY_hi": 0.20980521894809878,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "peexe",
+   "N_est": 15662,
+   "n": 100,
+   "TP": 21,
+   "TP_rate": 0.21,
+   "TP_lo": 0.14165549531645788,
+   "TP_hi": 0.2998014930196232,
+   "FP": 68,
+   "FP_rate": 0.68,
+   "FP_lo": 0.5833719774632081,
+   "FP_hi": 0.7633098918454312,
+   "GRAY": 11,
+   "GRAY_rate": 0.11,
+   "GRAY_lo": 0.06254131955225126,
+   "GRAY_hi": 0.18631463027903022,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "zip",
+   "N_est": 14842,
+   "n": 100,
+   "TP": 11,
+   "TP_rate": 0.11,
+   "TP_lo": 0.06254131955225126,
+   "TP_hi": 0.18631463027903022,
+   "FP": 82,
+   "FP_rate": 0.82,
+   "FP_lo": 0.7333246397578691,
+   "FP_hi": 0.8829986834574896,
+   "GRAY": 7,
+   "GRAY_rate": 0.07,
+   "GRAY_lo": 0.034318824364064096,
+   "GRAY_hi": 0.13749671006529757,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "batch",
+   "N_est": 10470,
+   "n": 100,
+   "TP": 56,
+   "TP_rate": 0.56,
+   "TP_lo": 0.4622792771125631,
+   "TP_hi": 0.6532813459903167,
+   "FP": 13,
+   "FP_rate": 0.13,
+   "FP_lo": 0.07757093858414264,
+   "FP_hi": 0.20980521894809878,
+   "GRAY": 31,
+   "GRAY_rate": 0.31,
+   "GRAY_lo": 0.22779563206132378,
+   "GRAY_hi": 0.40626239477955695,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "text",
+   "N_est": 9725,
+   "n": 100,
+   "TP": 16,
+   "TP_rate": 0.16,
+   "TP_lo": 0.10095202349473717,
+   "TP_hi": 0.24420444558894414,
+   "FP": 52,
+   "FP_rate": 0.52,
+   "FP_lo": 0.4231640509017654,
+   "FP_hi": 0.6153561567991945,
+   "GRAY": 32,
+   "GRAY_rate": 0.32,
+   "GRAY_lo": 0.2366901081545688,
+   "GRAY_hi": 0.4166280225367919,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "crx",
+   "N_est": 8982,
+   "n": 100,
+   "TP": 34,
+   "TP_rate": 0.34,
+   "TP_lo": 0.25461379497543,
+   "TP_hi": 0.43722454341689065,
+   "FP": 32,
+   "FP_rate": 0.32,
+   "FP_lo": 0.2366901081545688,
+   "FP_hi": 0.4166280225367919,
+   "GRAY": 34,
+   "GRAY_rate": 0.34,
+   "GRAY_lo": 0.25461379497543,
+   "GRAY_hi": 0.43722454341689065,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "powershell",
+   "N_est": 6193,
+   "n": 100,
+   "TP": 68,
+   "TP_rate": 0.68,
+   "TP_lo": 0.5833719774632081,
+   "TP_hi": 0.7633098918454312,
+   "FP": 12,
+   "FP_rate": 0.12,
+   "FP_lo": 0.06999337365267776,
+   "FP_hi": 0.19812268002908368,
+   "GRAY": 20,
+   "GRAY_rate": 0.2,
+   "GRAY_lo": 0.1333659225590988,
+   "GRAY_hi": 0.28883096192650237,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "web_script",
+   "N_est": 5859,
+   "n": 100,
+   "TP": 63,
+   "TP_rate": 0.63,
+   "TP_lo": 0.5322034757513312,
+   "TP_hi": 0.7181778743049083,
+   "FP": 13,
+   "FP_rate": 0.13,
+   "FP_lo": 0.07757093858414264,
+   "FP_hi": 0.20980521894809878,
+   "GRAY": 24,
+   "GRAY_rate": 0.24,
+   "GRAY_lo": 0.16691211265459965,
+   "GRAY_hi": 0.3323251872329213,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "shell",
+   "N_est": 5707,
+   "n": 100,
+   "TP": 28,
+   "TP_rate": 0.28,
+   "TP_lo": 0.2013955916759837,
+   "TP_hi": 0.37488212361345724,
+   "FP": 48,
+   "FP_rate": 0.48,
+   "FP_lo": 0.38464384320080547,
+   "FP_hi": 0.5768359490982345,
+   "GRAY": 24,
+   "GRAY_rate": 0.24,
+   "GRAY_lo": 0.16691211265459965,
+   "GRAY_hi": 0.3323251872329213,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "office",
+   "N_est": 1787,
+   "n": 100,
+   "TP": 3,
+   "TP_rate": 0.03,
+   "TP_lo": 0.010254338223414816,
+   "TP_hi": 0.08452078080402699,
+   "FP": 90,
+   "FP_rate": 0.9,
+   "FP_lo": 0.8256326956323347,
+   "FP_hi": 0.9447714583868639,
+   "GRAY": 7,
+   "GRAY_rate": 0.07,
+   "GRAY_lo": 0.034318824364064096,
+   "GRAY_hi": 0.13749671006529757,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "other",
+   "N_est": 1500,
+   "n": 100,
+   "TP": 27,
+   "TP_rate": 0.27,
+   "TP_lo": 0.1926946091766482,
+   "TP_hi": 0.3643230022623127,
+   "FP": 66,
+   "FP_rate": 0.66,
+   "FP_lo": 0.5627754565831095,
+   "FP_hi": 0.74538620502457,
+   "GRAY": 7,
+   "GRAY_rate": 0.07,
+   "GRAY_lo": 0.034318824364064096,
+   "GRAY_hi": 0.13749671006529757,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  }
+ ],
+ "categories": [
+  {
+   "category": "legit_library_component",
+   "n": 123,
+   "weight": 453793.1,
+   "share_sample": 0.124117053481332,
+   "share_weighted": 0.5396768791940507,
+   "batch": 0,
+   "crx": 0,
+   "elf": 68,
+   "lnk": 0,
+   "macho": 31,
+   "office": 6,
+   "other": 4,
+   "pdf": 0,
+   "peexe": 6,
+   "powershell": 0,
+   "python": 0,
+   "shell": 0,
+   "text": 1,
+   "web_script": 4,
+   "zip": 3
+  },
+  {
+   "category": "verdict_mismatch",
+   "n": 246,
+   "weight": 121002.91,
+   "share_sample": 0.248234106962664,
+   "share_weighted": 0.14390362665760803,
+   "batch": 8,
+   "crx": 1,
+   "elf": 0,
+   "lnk": 1,
+   "macho": 0,
+   "office": 15,
+   "other": 8,
+   "pdf": 0,
+   "peexe": 0,
+   "powershell": 10,
+   "python": 67,
+   "shell": 35,
+   "text": 46,
+   "web_script": 5,
+   "zip": 50
+  },
+  {
+   "category": "hallucination",
+   "n": 87,
+   "weight": 97030.75,
+   "share_sample": 0.08779011099899092,
+   "share_weighted": 0.11539455391864295,
+   "batch": 0,
+   "crx": 0,
+   "elf": 10,
+   "lnk": 21,
+   "macho": 29,
+   "office": 1,
+   "other": 15,
+   "pdf": 3,
+   "peexe": 2,
+   "powershell": 1,
+   "python": 1,
+   "shell": 0,
+   "text": 1,
+   "web_script": 0,
+   "zip": 3
+  },
+  {
+   "category": "capability_not_intent",
+   "n": 187,
+   "weight": 42767.299999999996,
+   "share_sample": 0.18869828456104945,
+   "share_weighted": 0.05086133525511014,
+   "batch": 1,
+   "crx": 25,
+   "elf": 2,
+   "lnk": 3,
+   "macho": 22,
+   "office": 56,
+   "other": 15,
+   "pdf": 1,
+   "peexe": 25,
+   "powershell": 0,
+   "python": 3,
+   "shell": 7,
+   "text": 6,
+   "web_script": 2,
+   "zip": 19
+  },
+  {
+   "category": "definition_boundary",
+   "n": 172,
+   "weight": 41850.71,
+   "share_sample": 0.17356205852674067,
+   "share_weighted": 0.049771273659417144,
+   "batch": 29,
+   "crx": 40,
+   "elf": 1,
+   "lnk": 6,
+   "macho": 8,
+   "office": 6,
+   "other": 2,
+   "pdf": 2,
+   "peexe": 9,
+   "powershell": 10,
+   "python": 6,
+   "shell": 14,
+   "text": 15,
+   "web_script": 19,
+   "zip": 5
+  },
+  {
+   "category": "legit_obfuscation",
+   "n": 17,
+   "weight": 23614.44,
+   "share_sample": 0.017154389505549948,
+   "share_weighted": 0.02808365152117817,
+   "batch": 0,
+   "crx": 0,
+   "elf": 3,
+   "lnk": 0,
+   "macho": 4,
+   "office": 2,
+   "other": 0,
+   "pdf": 0,
+   "peexe": 5,
+   "powershell": 0,
+   "python": 1,
+   "shell": 0,
+   "text": 1,
+   "web_script": 0,
+   "zip": 1
+  },
+  {
+   "category": "truncated_or_partial",
+   "n": 23,
+   "weight": 22384.6,
+   "share_sample": 0.02320887991927346,
+   "share_weighted": 0.026621054991817078,
+   "batch": 0,
+   "crx": 0,
+   "elf": 3,
+   "lnk": 0,
+   "macho": 0,
+   "office": 1,
+   "other": 0,
+   "pdf": 0,
+   "peexe": 19,
+   "powershell": 0,
+   "python": 0,
+   "shell": 0,
+   "text": 0,
+   "web_script": 0,
+   "zip": 0
+  },
+  {
+   "category": "other",
+   "n": 24,
+   "weight": 17685.41,
+   "share_sample": 0.024217961654894045,
+   "share_weighted": 0.021032507713465137,
+   "batch": 0,
+   "crx": 0,
+   "elf": 2,
+   "lnk": 0,
+   "macho": 0,
+   "office": 1,
+   "other": 7,
+   "pdf": 0,
+   "peexe": 2,
+   "powershell": 0,
+   "python": 2,
+   "shell": 2,
+   "text": 2,
+   "web_script": 0,
+   "zip": 6
+  },
+  {
+   "category": "security_research",
+   "n": 40,
+   "weight": 10188.62,
+   "share_sample": 0.04036326942482341,
+   "share_weighted": 0.012116893458481605,
+   "batch": 1,
+   "crx": 0,
+   "elf": 0,
+   "lnk": 1,
+   "macho": 0,
+   "office": 2,
+   "other": 6,
+   "pdf": 0,
+   "peexe": 1,
+   "powershell": 6,
+   "python": 5,
+   "shell": 6,
+   "text": 8,
+   "web_script": 4,
+   "zip": 0
+  },
+  {
+   "category": "alarming_keywords",
+   "n": 26,
+   "weight": 6489.22,
+   "share_sample": 0.026236125126135216,
+   "share_weighted": 0.007717354005610967,
+   "batch": 0,
+   "crx": 0,
+   "elf": 0,
+   "lnk": 4,
+   "macho": 4,
+   "office": 3,
+   "other": 8,
+   "pdf": 0,
+   "peexe": 1,
+   "powershell": 1,
+   "python": 2,
+   "shell": 0,
+   "text": 1,
+   "web_script": 1,
+   "zip": 1
+  },
+  {
+   "category": "installer_updater",
+   "n": 23,
+   "weight": 2369.62,
+   "share_sample": 0.02320887991927346,
+   "share_weighted": 0.0028180885220066287,
+   "batch": 1,
+   "crx": 0,
+   "elf": 0,
+   "lnk": 1,
+   "macho": 1,
+   "office": 1,
+   "other": 7,
+   "pdf": 0,
+   "peexe": 7,
+   "powershell": 0,
+   "python": 0,
+   "shell": 3,
+   "text": 0,
+   "web_script": 1,
+   "zip": 1
+  },
+  {
+   "category": "admin_tool",
+   "n": 11,
+   "weight": 893.22,
+   "share_sample": 0.011099899091826439,
+   "share_weighted": 0.0010622686462921317,
+   "batch": 4,
+   "crx": 0,
+   "elf": 0,
+   "lnk": 0,
+   "macho": 0,
+   "office": 1,
+   "other": 0,
+   "pdf": 0,
+   "peexe": 1,
+   "powershell": 3,
+   "python": 0,
+   "shell": 2,
+   "text": 0,
+   "web_script": 0,
+   "zip": 0
+  },
+  {
+   "category": "test_or_template",
+   "n": 12,
+   "weight": 790.84,
+   "share_sample": 0.012108980827447022,
+   "share_weighted": 0.0009405124563194616,
+   "batch": 0,
+   "crx": 0,
+   "elf": 0,
+   "lnk": 0,
+   "macho": 0,
+   "office": 2,
+   "other": 1,
+   "pdf": 0,
+   "peexe": 1,
+   "powershell": 1,
+   "python": 0,
+   "shell": 3,
+   "text": 3,
+   "web_script": 1,
+   "zip": 0
+  }
+ ],
+ "agreement": {
+  "n": 248,
+  "kappa_5": 0.9064903725302902,
+  "agree_5": 0.9395161290322581,
+  "kappa_bin": 0.9246830157163466,
+  "agree_bin": 0.967741935483871,
+  "confusion": {
+   "benign": {
+    "benign": 118,
+    "dual_use_hacktool": 0,
+    "indeterminate": 1,
+    "malicious": 0,
+    "pua_grayware": 1
+   },
+   "dual_use_hacktool": {
+    "benign": 1,
+    "dual_use_hacktool": 12,
+    "indeterminate": 0,
+    "malicious": 1,
+    "pua_grayware": 0
+   },
+   "indeterminate": {
+    "benign": 4,
+    "dual_use_hacktool": 0,
+    "indeterminate": 15,
+    "malicious": 1,
+    "pua_grayware": 0
+   },
+   "malicious": {
+    "benign": 2,
+    "dual_use_hacktool": 1,
+    "indeterminate": 2,
+    "malicious": 73,
+    "pua_grayware": 1
+   },
+   "pua_grayware": {
+    "benign": 0,
+    "dual_use_hacktool": 0,
+    "indeterminate": 0,
+    "malicious": 0,
+    "pua_grayware": 15
+   }
+  }
+ },
+ "vt_signals": [
+  {
+   "outcome": "FP",
+   "signed": 0.066,
+   "gti_mal": 0.0,
+   "has_yara": 0.149,
+   "sandbox_mal": 0.079,
+   "truncated": 0.319
+  },
+  {
+   "outcome": "GRAY",
+   "signed": 0.034,
+   "gti_mal": 0.0,
+   "has_yara": 0.081,
+   "sandbox_mal": 0.038,
+   "truncated": 0.277
+  },
+  {
+   "outcome": "TP",
+   "signed": 0.008,
+   "gti_mal": 0.0,
+   "has_yara": 0.075,
+   "sandbox_mal": 0.047,
+   "truncated": 0.132
+  }
+ ],
+ "drivers": {
+  "n": 1265,
+  "coef_std": [
+   [
+    "st_pdf",
+    -0.9240077400361943
+   ],
+   [
+    "log_size",
+    0.6475916151668072
+   ],
+   [
+    "st_macho",
+    0.6475542117992663
+   ],
+   [
+    "entropy",
+    -0.6018311738597789
+   ],
+   [
+    "st_office",
+    0.5788008917566873
+   ],
+   [
+    "st_powershell",
+    -0.5204757091446456
+   ],
+   [
+    "st_zip",
+    0.5126941886158675
+   ],
+   [
+    "st_web_script",
+    -0.5093806352488705
+   ],
+   [
+    "st_lnk",
+    -0.41749067097700476
+   ],
+   [
+    "st_batch",
+    -0.37306897631554203
+   ],
+   [
+    "st_python",
+    0.3035931155807273
+   ],
+   [
+    "has_urls",
+    -0.2950654198374921
+   ],
+   [
+    "kw_shell",
+    -0.23996814045294568
+   ],
+   [
+    "st_elf",
+    0.2334599592223767
+   ],
+   [
+    "st_shell",
+    0.2098931293739322
+   ],
+   [
+    "signed",
+    0.2064388135885699
+   ],
+   [
+    "kw_persistence",
+    -0.1763763195546191
+   ],
+   [
+    "truncated",
+    0.16845674019763482
+   ],
+   [
+    "kw_download_exec",
+    -0.16437865191170759
+   ],
+   [
+    "st_text",
+    0.16412690582006625
+   ],
+   [
+    "has_behaviour",
+    0.16083412308524087
+   ],
+   [
+    "kw_crypto_mining",
+    -0.15412563946433488
+   ],
+   [
+    "b64_blob",
+    0.09618717757460564
+   ],
+   [
+    "log_times_submitted",
+    -0.08889222355528924
+   ],
+   [
+    "st_crx",
+    -0.07281299824376751
+   ],
+   [
+    "unique_sources",
+    0.06943076025195558
+   ],
+   [
+    "st_other",
+    0.059866649170068426
+   ],
+   [
+    "kw_iex_eval",
+    -0.049125471749360126
+   ],
+   [
+    "st_peexe",
+    0.033801852017699495
+   ],
+   [
+    "kw_credentials",
+    -0.03110516655922378
+   ],
+   [
+    "kw_exfil_chat",
+    -0.023218600218837596
+   ],
+   [
+    "kw_defender",
+    0.002208918585567128
+   ]
+  ],
+  "univariate": {
+   "signed": {
+    "0": {
+     "fp_rate": 0.5829892650701899,
+     "n": 1211
+    },
+    "1": {
+     "fp_rate": 0.9259259259259259,
+     "n": 54
+    }
+   },
+   "truncated": {
+    "0": {
+     "fp_rate": 0.5381400208986415,
+     "n": 957
+    },
+    "1": {
+     "fp_rate": 0.7824675324675324,
+     "n": 308
+    }
+   },
+   "has_behaviour": {
+    "0": {
+     "fp_rate": 0.6125730994152047,
+     "n": 684
+    },
+    "1": {
+     "fp_rate": 0.5800344234079173,
+     "n": 581
+    }
+   },
+   "b64_blob": {
+    "0": {
+     "fp_rate": 0.5904522613065326,
+     "n": 1194
+    },
+    "1": {
+     "fp_rate": 0.7183098591549296,
+     "n": 71
+    }
+   },
+   "has_urls": {
+    "0": {
+     "fp_rate": 0.602287166454892,
+     "n": 787
+    },
+    "1": {
+     "fp_rate": 0.5899581589958159,
+     "n": 478
+    }
+   },
+   "kw_download_exec": {
+    "0": {
+     "fp_rate": 0.6120313862249346,
+     "n": 1147
+    },
+    "1": {
+     "fp_rate": 0.4576271186440678,
+     "n": 118
+    }
+   },
+   "kw_iex_eval": {
+    "0": {
+     "fp_rate": 0.6021328958162429,
+     "n": 1219
+    },
+    "1": {
+     "fp_rate": 0.4782608695652174,
+     "n": 46
+    }
+   },
+   "kw_defender": {
+    "0": {
+     "fp_rate": 0.6006364359586317,
+     "n": 1257
+    },
+    "1": {
+     "fp_rate": 0.125,
+     "n": 8
+    }
+   },
+   "kw_persistence": {
+    "0": {
+     "fp_rate": 0.6099754701553557,
+     "n": 1223
+    },
+    "1": {
+     "fp_rate": 0.23809523809523808,
+     "n": 42
+    }
+   },
+   "kw_credentials": {
+    "0": {
+     "fp_rate": 0.592797783933518,
+     "n": 1083
+    },
+    "1": {
+     "fp_rate": 0.6263736263736264,
+     "n": 182
+    }
+   },
+   "kw_shell": {
+    "0": {
+     "fp_rate": 0.6165755919854281,
+     "n": 1098
+    },
+    "1": {
+     "fp_rate": 0.47305389221556887,
+     "n": 167
+    }
+   },
+   "kw_crypto_mining": {
+    "0": {
+     "fp_rate": 0.598731165741475,
+     "n": 1261
+    },
+    "1": {
+     "fp_rate": 0.25,
+     "n": 4
+    }
+   },
+   "kw_exfil_chat": {
+    "0": {
+     "fp_rate": 0.6003197442046363,
+     "n": 1251
+    },
+    "1": {
+     "fp_rate": 0.35714285714285715,
+     "n": 14
+    }
+   },
+   "st_batch": {
+    "0": {
+     "fp_rate": 0.6212374581939799,
+     "n": 1196
+    },
+    "1": {
+     "fp_rate": 0.18840579710144928,
+     "n": 69
+    }
+   },
+   "st_crx": {
+    "0": {
+     "fp_rate": 0.603836530442035,
+     "n": 1199
+    },
+    "1": {
+     "fp_rate": 0.48484848484848486,
+     "n": 66
+    }
+   },
+   "st_elf": {
+    "0": {
+     "fp_rate": 0.5728987993138936,
+     "n": 1166
+    },
+    "1": {
+     "fp_rate": 0.8888888888888888,
+     "n": 99
+    }
+   },
+   "st_lnk": {
+    "0": {
+     "fp_rate": 0.6213921901528013,
+     "n": 1178
+    },
+    "1": {
+     "fp_rate": 0.27586206896551724,
+     "n": 87
+    }
+   },
+   "st_macho": {
+    "0": {
+     "fp_rate": 0.5672913117546848,
+     "n": 1174
+    },
+    "1": {
+     "fp_rate": 0.989010989010989,
+     "n": 91
+    }
+   },
+   "st_office": {
+    "0": {
+     "fp_rate": 0.568259385665529,
+     "n": 1172
+    },
+    "1": {
+     "fp_rate": 0.967741935483871,
+     "n": 93
+    }
+   },
+   "st_other": {
+    "0": {
+     "fp_rate": 0.5887372013651877,
+     "n": 1172
+    },
+    "1": {
+     "fp_rate": 0.7096774193548387,
+     "n": 93
+    }
+   },
+   "st_pdf": {
+    "0": {
+     "fp_rate": 0.644082332761578,
+     "n": 1166
+    },
+    "1": {
+     "fp_rate": 0.050505050505050504,
+     "n": 99
+    }
+   },
+   "st_peexe": {
+    "0": {
+     "fp_rate": 0.5850340136054422,
+     "n": 1176
+    },
+    "1": {
+     "fp_rate": 0.7640449438202247,
+     "n": 89
+    }
+   },
+   "st_powershell": {
+    "0": {
+     "fp_rate": 0.6278481012658228,
+     "n": 1185
+    },
+    "1": {
+     "fp_rate": 0.15,
+     "n": 80
+    }
+   },
+   "st_python": {
+    "0": {
+     "fp_rate": 0.5793044953350297,
+     "n": 1179
+    },
+    "1": {
+     "fp_rate": 0.8488372093023255,
+     "n": 86
+    }
+   },
+   "st_shell": {
+    "0": {
+     "fp_rate": 0.5954583683767872,
+     "n": 1189
+    },
+    "1": {
+     "fp_rate": 0.631578947368421,
+     "n": 76
+    }
+   },
+   "st_text": {
+    "0": {
+     "fp_rate": 0.5881370091896407,
+     "n": 1197
+    },
+    "1": {
+     "fp_rate": 0.7647058823529411,
+     "n": 68
+    }
+   },
+   "st_web_script": {
+    "0": {
+     "fp_rate": 0.6248948696383515,
+     "n": 1189
+    },
+    "1": {
+     "fp_rate": 0.17105263157894737,
+     "n": 76
+    }
+   },
+   "st_zip": {
+    "0": {
+     "fp_rate": 0.5750853242320819,
+     "n": 1172
+    },
+    "1": {
+     "fp_rate": 0.8817204301075269,
+     "n": 93
+    }
+   }
+  }
+ },
+ "clusters": [
+  {
+   "cluster": 3,
+   "n": 266,
+   "top_terms": [
+    "file",
+    "configuration",
+    "code",
+    "data",
+    "lnk",
+    "function",
+    "state",
+    "using",
+    "target",
+    "logic",
+    "lnk file",
+    "size"
+   ],
+   "strata": {
+    "text": 63,
+    "python": 63,
+    "other": 40,
+    "lnk": 35,
+    "macho": 24,
+    "peexe": 15,
+    "shell": 8,
+    "web_script": 7,
+    "powershell": 5,
+    "pdf": 2,
+    "elf": 2,
+    "batch": 1,
+    "zip": 1
+   },
+   "categories": {
+    "verdict_mismatch": 113,
+    "definition_boundary": 37,
+    "hallucination": 36,
+    "capability_not_intent": 27,
+    "alarming_keywords": 15,
+    "legit_library_component": 13,
+    "security_research": 11,
+    "installer_updater": 5,
+    "other": 4,
+    "test_or_template": 4,
+    "legit_obfuscation": 1
+   },
+   "examples": [
+    "25b4a5c881a8e31f24bed60fec288a1ad995b258856b6b924728b27c7f7b174b",
+    "27b7a89a9537dab48fb55f6a6c925a50ad663da39b61c7f85b77ea62951a9ada",
+    "28ea59be46f19e6df00d0479f18cdad2551ee235c3b087a38eab619890c68ed2",
+    "46998f648c8695680e46a3d30b0beb3858674b4bcd08e699008a92934b83d836",
+    "4e7995ecff40348e67285dc2240f718c03c3e9603d5415d8e9bd0078a19e72cf"
+   ]
+  },
+  {
+   "cluster": 6,
+   "n": 160,
+   "top_terms": [
+    "script",
+    "file",
+    "command",
+    "directory",
+    "windows",
+    "user",
+    "exe",
+    "executes",
+    "loop",
+    "local",
+    "execution",
+    "files"
+   ],
+   "strata": {
+    "shell": 62,
+    "batch": 43,
+    "powershell": 26,
+    "web_script": 13,
+    "python": 8,
+    "text": 5,
+    "peexe": 2,
+    "lnk": 1
+   },
+   "categories": {
+    "definition_boundary": 63,
+    "verdict_mismatch": 54,
+    "security_research": 13,
+    "admin_tool": 10,
+    "capability_not_intent": 7,
+    "installer_updater": 5,
+    "test_or_template": 4,
+    "other": 3,
+    "hallucination": 1
+   },
+   "examples": [
+    "00da92af0c9cc891759a71bd4f77108d2935f49a59ba60a16c31c82979e3c704",
+    "99c6303ad1c51e1244ff9dd478657dbf340aa6d1afd1e22bde21cb59db77e150",
+    "997d13fa69292729d906e7d05a69a7a8aaf2f54c0eeda10c24c704ac7e08f9a6",
+    "03516cdc0ad31e89fdbbfbc16bcbfeb3377f1f51b907fab5d6f66b3c4edafd04",
+    "0b43fde76f938440f6c1e33aec8bf6da359a5af83830322327e2f527235c7687"
+   ]
+  },
+  {
+   "cluster": 2,
+   "n": 118,
+   "top_terms": [
+    "binary",
+    "python",
+    "mach",
+    "process",
+    "compiled",
+    "cython",
+    "sample",
+    "module",
+    "loader",
+    "malicious",
+    "memory",
+    "dll"
+   ],
+   "strata": {
+    "macho": 67,
+    "peexe": 43,
+    "elf": 6,
+    "zip": 1,
+    "powershell": 1
+   },
+   "categories": {
+    "capability_not_intent": 32,
+    "hallucination": 30,
+    "legit_library_component": 22,
+    "legit_obfuscation": 12,
+    "definition_boundary": 9,
+    "alarming_keywords": 4,
+    "truncated_or_partial": 4,
+    "security_research": 2,
+    "installer_updater": 2,
+    "test_or_template": 1
+   },
+   "examples": [
+    "f95c8f4acaa0d63fd9af35e5d6310ade8d4eb3b7aab8fc1645086606628c8428",
+    "fcb37d3791a00e572eca77333b56c17f4e518427a19564e05cb9563231939c82",
+    "0c2e9e30952da1d1e10f1457ebce38679fa8355ccbf79e5e2a569286c9c27c0f",
+    "f79066b4ebf55b3bd09916c7aaef446d4a6ef421f1fd44f49c7f0773b33f2b73",
+    "fdabb6aad059c9d25fe95c92e569dedcbfc6c5b3dec2da26ad401ed6cced3646"
+   ]
+  },
+  {
+   "cluster": 4,
+   "n": 114,
+   "top_terms": [
+    "extension",
+    "js",
+    "skill",
+    "user",
+    "data",
+    "md",
+    "type skill",
+    "remote",
+    "background",
+    "skill md",
+    "type",
+    "unauthorized"
+   ],
+   "strata": {
+    "crx": 66,
+    "web_script": 17,
+    "zip": 13,
+    "text": 12,
+    "other": 3,
+    "shell": 2,
+    "python": 1
+   },
+   "categories": {
+    "definition_boundary": 53,
+    "capability_not_intent": 42,
+    "security_research": 9,
+    "legit_library_component": 5,
+    "verdict_mismatch": 2,
+    "hallucination": 1,
+    "test_or_template": 1,
+    "installer_updater": 1
+   },
+   "examples": [
+    "092aa49b74ede0b30a71b963b3f68e1eb7667ec5525d1c7722a97e2853b600de",
+    "3299bdccf418030eabd7191671e4e60fe56e98bf8bb3f055375e8296abf1b310",
+    "b75799421812dd3fdebb474a4d73284fbf3e44fab8c4f994c856635068aa1ae4",
+    "29b48ced9da1c774f72caccf0f45263af256899434e099aa600fb02da2387c10",
+    "2bb8ee2ea677d45158ee972edaae1912ab331cc9d7614de931a8cfee6a1ab860"
+   ]
+  },
+  {
+   "cluster": 5,
+   "n": 108,
+   "top_terms": [
+    "binary",
+    "elf",
+    "obfuscated",
+    "standard",
+    "imports",
+    "analysis",
+    "elf binary",
+    "instructions",
+    "indicators",
+    "malware",
+    "custom",
+    "anti"
+   ],
+   "strata": {
+    "elf": 81,
+    "peexe": 19,
+    "macho": 8
+   },
+   "categories": {
+    "legit_library_component": 72,
+    "truncated_or_partial": 18,
+    "hallucination": 11,
+    "other": 4,
+    "legit_obfuscation": 1,
+    "installer_updater": 1,
+    "alarming_keywords": 1
+   },
+   "examples": [
+    "5f5c72ac85b6d8c7ea78ce4bf10695f5f1aea7409cc580eaf17a9ab18afd686d",
+    "0dfaffe1f3d522134014d705e93b3e284613e343973439a698484c3b71f547a6",
+    "42721c526ff1bb6121c003357484d2b86263ff93f51230f065584c392514577e",
+    "63f8346011c8491a1058d66b185cd95301ecbbdf7e0b89caaefc197736490d55",
+    "67fa489cd4de1ec388584ca94a37b6112b69e865007e89ed3b8e7744bb727df2"
+   ]
+  },
+  {
+   "cluster": 1,
+   "n": 105,
+   "top_terms": [
+    "package",
+    "arbitrary",
+    "py",
+    "code",
+    "version",
+    "code execution",
+    "whl version",
+    "whl",
+    "description",
+    "execution",
+    "python",
+    "arbitrary code"
+   ],
+   "strata": {
+    "zip": 74,
+    "python": 15,
+    "other": 13,
+    "text": 2,
+    "office": 1
+   },
+   "categories": {
+    "verdict_mismatch": 60,
+    "capability_not_intent": 21,
+    "other": 8,
+    "legit_library_component": 4,
+    "security_research": 3,
+    "hallucination": 3,
+    "alarming_keywords": 2,
+    "definition_boundary": 2,
+    "installer_updater": 1,
+    "legit_obfuscation": 1
+   },
+   "examples": [
+    "422c79d9a34f5757b585ad65be5dfaebfc54bc1ca9839280d76fd9638ea3206f",
+    "5533af6b528be79772f56f8300dc4576fcac81b442e64ade33c8c2da2902a50e",
+    "7e6f498797972844aeedded0b5a3f7b6c7f46ccd1d4ab48f1d1705192c20cff8",
+    "a0d54502376dac31942e011e065464f0092665fd5ad8548704886be6e98bdd64",
+    "f2a0ba971838936ceda3c132a5e07eb13ccae30ab9b9d3740fca238c4e7dacdc"
+   ]
+  },
+  {
+   "cluster": 7,
+   "n": 103,
+   "top_terms": [
+    "macro",
+    "document",
+    "workbook",
+    "subroutine",
+    "macros",
+    "application",
+    "excel",
+    "external",
+    "user",
+    "data",
+    "sheet",
+    "bas"
+   ],
+   "strata": {
+    "office": 96,
+    "pdf": 4,
+    "text": 2,
+    "lnk": 1
+   },
+   "categories": {
+    "capability_not_intent": 58,
+    "verdict_mismatch": 16,
+    "definition_boundary": 8,
+    "legit_library_component": 6,
+    "alarming_keywords": 4,
+    "hallucination": 2,
+    "test_or_template": 2,
+    "security_research": 2,
+    "legit_obfuscation": 2,
+    "installer_updater": 1,
+    "admin_tool": 1,
+    "truncated_or_partial": 1
+   },
+   "examples": [
+    "2e04ffa1196f6bf7fe4db5bda406ac631da01d1ebdb740bafafe7995098d967b",
+    "b209eb6e69f28f245729ab3866825fbe466a884730a4fba911074dbb8170712a",
+    "b35a5abca1d36228bffd4b5eb8e7af7f68004fba6e2462c86146cee950eed481",
+    "3c7e0949706244e617ffaa33e99034fd5592a5f9333f9dbac6d1503d600ce645",
+    "04f383b7723d0d93d02f29cad8853ec223d973164c0ca1c9fe2de1934edd9ca8"
+   ]
+  },
+  {
+   "cluster": 0,
+   "n": 17,
+   "top_terms": [
+    "binary",
+    "msi",
+    "targetdir",
+    "version manufacturer",
+    "manufacturer targetdir",
+    "product version",
+    "manufacturer",
+    "product",
+    "flagged",
+    "installer",
+    "tables",
+    "msi package"
+   ],
+   "strata": {
+    "other": 17
+   },
+   "categories": {
+    "installer_updater": 7,
+    "other": 5,
+    "hallucination": 3,
+    "legit_library_component": 1,
+    "verdict_mismatch": 1
+   },
+   "examples": [
+    "5d01ef1438f4ced49e148ecad57a61fa85f728badecc17a406e58c357d0587b4",
+    "53dcf9bb4e7c4958eeab465a4846a8f555b01f6ba2e2edcf0092d16fc16033b3",
+    "cca1011711b1f5ef1ccaea157ae2813ca94755d2e4c38cc4a052f9e6eee0294c",
+    "096c6e34b59bd3c913a7576e10f8952b3f9c20bb43fef85374a101f34f5c11db",
+    "1775202820013050ed58dac22ca2d773fb42a0f6e9c2d90d099c37ccce4bad49"
+   ]
+  }
+ ],
+ "revised_after_ci": 24,
+ "revised_to": {
+  "pua_grayware": 10,
+  "malicious": 7,
+  "indeterminate": 6,
+  "dual_use_hacktool": 1
+ },
+ "resolution": {
+  "n_indet": 73,
+  "resolved": 73,
+  "p3_labels": {
+   "benign": 37,
+   "malicious": 28,
+   "pua_grayware": 5,
+   "dual_use_hacktool": 3
+  },
+  "p3_basis": {
+   "debil": 34,
+   "contextual": 34,
+   "directo": 5
+  },
+  "p3_label_by_basis": {
+   "benign": {
+    "contextual": 12,
+    "debil": 21,
+    "directo": 4
+   },
+   "dual_use_hacktool": {
+    "contextual": 0,
+    "debil": 3,
+    "directo": 0
+   },
+   "malicious": {
+    "contextual": 19,
+    "debil": 8,
+    "directo": 1
+   },
+   "pua_grayware": {
+    "contextual": 3,
+    "debil": 2,
+    "directo": 0
+   }
+  },
+  "p3_agree": 0.7534246575342466,
+  "p3_agree_bin": 0.7534246575342466,
+  "p3_n_both": 73,
+  "global_if_weak_unresolved": {
+   "TP": 0.3784508156377443,
+   "FP": 0.5617708992523323,
+   "GRAY": 0.036019005179768436,
+   "INDET": 0.02375927993015516
+  },
+  "p4_n": 262,
+  "p4_revised": 0,
+  "p4_transitions": {}
+ },
+ "annexes": {
+  "complement": {
+   "n_total": 301,
+   "n_judged": 233,
+   "n_no_new_indicators": 68,
+   "revised": 0,
+   "to_malicious": 0,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.016220123491819
+  },
+  "disasm": {
+   "n_total": 40,
+   "n_judged": 30,
+   "n_no_new_indicators": 0,
+   "revised": 0,
+   "to_malicious": 0,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.113517091390478
+  }
+ },
+ "recheck": {
+  "n": 1490,
+  "detected_now": 0,
+  "scanned_only_at_upload": 0.7543624161073825,
+  "last_scan_older_60d": 0.9684563758389262,
+  "median_gap_days": 0.0
+ },
+ "nonresponse": {
+  "n": 10,
+  "substituted": 10,
+  "by_stratum": {
+   "other": 2,
+   "crx": 2,
+   "powershell": 1,
+   "text": 1,
+   "elf": 1,
+   "zip": 1,
+   "python": 1,
+   "web_script": 1
+  },
+  "fp_bounds": {
+   "all_FP": 0.5759697886339575,
+   "all_TP": 0.5697340654955202
+  }
+ },
+ "sample_size": {
+  "fp_halfwidth": 0.03443822105422799,
+  "fp_halfwidth_neyman_same_n": 0.015539129666641673,
+  "neyman_alloc": {
+   "elf": 738,
+   "pdf": 318,
+   "python": 244,
+   "macho": 42,
+   "lnk": 40,
+   "peexe": 26,
+   "zip": 20,
+   "batch": 12,
+   "text": 17,
+   "crx": 15,
+   "powershell": 7,
+   "web_script": 7,
+   "shell": 10,
+   "office": 2,
+   "other": 2
+  },
+  "stratum_halfwidth_max": 0.09609605294871457,
+  "fp_halfwidth_elf_plus_200": 0.024079989550298764,
+  "fp_halfwidth_elf_plus_400": 0.021415341748732913,
+  "sensitivity_N_elf": {
+   "elf_x0.8": {
+    "FP": 0.5429650682543187,
+    "TP": 0.4127954134133308
+   },
+   "elf_x1.2": {
+    "FP": 0.6012682316495884,
+    "TP": 0.3604152925394006
+   }
+  }
+ },
+ "rescan": {
+  "n_requested": 1500,
+  "n_completed": 1500,
+  "engines_median": 62.0,
+  "ci_still_malicious": 1.0,
+  "by_outcome": {
+   "ge1": {
+    "TP": {
+     "k": 68,
+     "n": 509,
+     "rate": 0.13359528487229863,
+     "lo": 0.10676671239930469,
+     "hi": 0.1659131950029029
+    },
+    "FP": {
+     "k": 44,
+     "n": 756,
+     "rate": 0.0582010582010582,
+     "lo": 0.04363840024193319,
+     "hi": 0.0772310020124314
+    },
+    "GRAY": {
+     "k": 9,
+     "n": 235,
+     "rate": 0.03829787234042553,
+     "lo": 0.02027700484294282,
+     "hi": 0.07117105110710942
+    }
+   },
+   "ge2": {
+    "TP": {
+     "k": 39,
+     "n": 509,
+     "rate": 0.07662082514734773,
+     "lo": 0.05655365541998987,
+     "hi": 0.10303090246298997
+    },
+    "FP": {
+     "k": 1,
+     "n": 756,
+     "rate": 0.0013227513227513227,
+     "lo": 0.00023353025415814854,
+     "hi": 0.007454387859301288
+    },
+    "GRAY": {
+     "k": 2,
+     "n": 235,
+     "rate": 0.00851063829787234,
+     "lo": 0.00233698621230744,
+     "hi": 0.030494815282909468
+    }
+   },
+   "ge5": {
+    "TP": {
+     "k": 12,
+     "n": 509,
+     "rate": 0.023575638506876228,
+     "lo": 0.01353659413740206,
+     "hi": 0.04075229350353814
+    },
+    "FP": {
+     "k": 0,
+     "n": 756,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.005055790575298851
+    },
+    "GRAY": {
+     "k": 2,
+     "n": 235,
+     "rate": 0.00851063829787234,
+     "lo": 0.00233698621230744,
+     "hi": 0.030494815282909468
+    }
+   }
+  },
+  "by_stratum": [
+   {
+    "stratum": "batch",
+    "n": 100,
+    "TP": "0/56",
+    "FP": "0/13",
+    "GRAY": "0/31"
+   },
+   {
+    "stratum": "crx",
+    "n": 100,
+    "TP": "0/34",
+    "FP": "0/32",
+    "GRAY": "0/34"
+   },
+   {
+    "stratum": "elf",
+    "n": 100,
+    "TP": "0/11",
+    "FP": "0/88",
+    "GRAY": "0/1"
+   },
+   {
+    "stratum": "lnk",
+    "n": 100,
+    "TP": "0/63",
+    "FP": "0/24",
+    "GRAY": "0/13"
+   },
+   {
+    "stratum": "macho",
+    "n": 100,
+    "TP": "0/1",
+    "FP": "0/90",
+    "GRAY": "1/9"
+   },
+   {
+    "stratum": "office",
+    "n": 100,
+    "TP": "0/3",
+    "FP": "0/90",
+    "GRAY": "0/7"
+   },
+   {
+    "stratum": "other",
+    "n": 100,
+    "TP": "2/27",
+    "FP": "0/66",
+    "GRAY": "0/7"
+   },
+   {
+    "stratum": "pdf",
+    "n": 100,
+    "TP": "5/94",
+    "FP": "0/5",
+    "GRAY": "0/1"
+   },
+   {
+    "stratum": "peexe",
+    "n": 100,
+    "TP": "2/21",
+    "FP": "1/68",
+    "GRAY": "1/11"
+   },
+   {
+    "stratum": "powershell",
+    "n": 100,
+    "TP": "15/68",
+    "FP": "0/12",
+    "GRAY": "0/20"
+   },
+   {
+    "stratum": "python",
+    "n": 100,
+    "TP": "0/13",
+    "FP": "0/73",
+    "GRAY": "0/14"
+   },
+   {
+    "stratum": "shell",
+    "n": 100,
+    "TP": "4/28",
+    "FP": "0/48",
+    "GRAY": "0/24"
+   },
+   {
+    "stratum": "text",
+    "n": 100,
+    "TP": "0/16",
+    "FP": "0/52",
+    "GRAY": "0/32"
+   },
+   {
+    "stratum": "web_script",
+    "n": 100,
+    "TP": "9/63",
+    "FP": "0/13",
+    "GRAY": "0/24"
+   },
+   {
+    "stratum": "zip",
+    "n": 100,
+    "TP": "2/11",
+    "FP": "0/82",
+    "GRAY": "0/7"
+   }
+  ],
+  "lift": {
+   "ge1": 2.2954098946240404,
+   "ge2": 57.92534381139489,
+   "ge5": null
+  },
+  "pop_detected_ge1": 0.026445493777246514,
+  "pop_detected_ge2": 0.017434623001921907,
+  "pop_detected_ge5": 0.007060649873435522,
+  "generic_share_TP": 0.431924882629108,
+  "n_names_TP": 213,
+  "generic_share_FP": 0.13333333333333333,
+  "n_names_FP": 45,
+  "fp_detected_ge2": 1,
+  "tp_undetected": 441,
+  "fp_detected_categories": {
+   "capability_not_intent": 1
+  },
+  "fp_detected_strata": {
+   "peexe": 1
+  }
+ }
+}

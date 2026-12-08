@@ -1,0 +1,590 @@
+{
+ "study": "inverse",
+ "global": {
+  "TP": {
+   "estimate": 0.32770758579229653,
+   "lo": 0.25995460719798696,
+   "hi": 0.3954605643866061
+  },
+  "FP": {
+   "estimate": 0.46218317842494394,
+   "lo": 0.3906696498104848,
+   "hi": 0.5336967070394031
+  },
+  "GRAY": {
+   "estimate": 0.21010923578275953,
+   "lo": 0.1570845029867347,
+   "hi": 0.26313396857878435
+  },
+  "INDET": {
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.014120635007948044
+  },
+  "N_population": 185502,
+  "n_sample": 1280
+ },
+ "strata": [
+  {
+   "stratum": "peexe",
+   "N_est": 132269,
+   "n": 100,
+   "TP": 37,
+   "TP_rate": 0.37,
+   "TP_lo": 0.28182212569509163,
+   "TP_hi": 0.46779652424866885,
+   "FP": 48,
+   "FP_rate": 0.48,
+   "FP_lo": 0.38464384320080547,
+   "FP_hi": 0.5768359490982345,
+   "GRAY": 15,
+   "GRAY_rate": 0.15,
+   "GRAY_lo": 0.09305903191162297,
+   "GRAY_hi": 0.23283733332157835,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "macho",
+   "N_est": 28102,
+   "n": 100,
+   "TP": 0,
+   "TP_rate": 0.0,
+   "TP_lo": 0.0,
+   "TP_hi": 0.03699480747600191,
+   "FP": 44,
+   "FP_rate": 0.44,
+   "FP_lo": 0.34671865400968327,
+   "FP_hi": 0.537720722887437,
+   "GRAY": 56,
+   "GRAY_rate": 0.56,
+   "GRAY_lo": 0.4622792771125631,
+   "GRAY_hi": 0.6532813459903167,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "zip",
+   "N_est": 6821,
+   "n": 100,
+   "TP": 9,
+   "TP_rate": 0.09,
+   "TP_lo": 0.04807199516388488,
+   "TP_hi": 0.16226374696643667,
+   "FP": 77,
+   "FP_rate": 0.77,
+   "FP_lo": 0.6784543514317231,
+   "FP_hi": 0.841568452531236,
+   "GRAY": 14,
+   "GRAY_rate": 0.14,
+   "GRAY_lo": 0.08526265754464905,
+   "GRAY_hi": 0.22137360383807236,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "elf",
+   "N_est": 4820,
+   "n": 100,
+   "TP": 79,
+   "TP_rate": 0.79,
+   "TP_lo": 0.7001985069803768,
+   "TP_hi": 0.8583445046835422,
+   "FP": 19,
+   "FP_rate": 0.19,
+   "FP_lo": 0.1251465399270426,
+   "FP_hi": 0.27779024070807856,
+   "GRAY": 2,
+   "GRAY_rate": 0.02,
+   "GRAY_lo": 0.005501852234968185,
+   "GRAY_hi": 0.07001316294199365,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "office",
+   "N_est": 4339,
+   "n": 100,
+   "TP": 72,
+   "TP_rate": 0.72,
+   "TP_lo": 0.6251178763865427,
+   "TP_hi": 0.7986044083240164,
+   "FP": 25,
+   "FP_rate": 0.25,
+   "FP_lo": 0.1754509400372426,
+   "FP_hi": 0.3430464637007583,
+   "GRAY": 3,
+   "GRAY_rate": 0.03,
+   "GRAY_lo": 0.010254338223414816,
+   "GRAY_hi": 0.08452078080402699,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "pdf",
+   "N_est": 3971,
+   "n": 100,
+   "TP": 87,
+   "TP_rate": 0.87,
+   "TP_lo": 0.7901947810519012,
+   "TP_hi": 0.9224290614158575,
+   "FP": 10,
+   "FP_rate": 0.1,
+   "FP_lo": 0.05522854161313613,
+   "FP_hi": 0.1743673043676654,
+   "GRAY": 3,
+   "GRAY_rate": 0.03,
+   "GRAY_lo": 0.010254338223414816,
+   "GRAY_hi": 0.08452078080402699,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "web_script",
+   "N_est": 2682,
+   "n": 100,
+   "TP": 8,
+   "TP_rate": 0.08,
+   "TP_lo": 0.04109296948581091,
+   "TP_hi": 0.14998266879403072,
+   "FP": 47,
+   "FP_rate": 0.47,
+   "FP_lo": 0.3751065198210374,
+   "FP_hi": 0.5671131686275227,
+   "GRAY": 45,
+   "GRAY_rate": 0.45,
+   "GRAY_lo": 0.3561437510640346,
+   "GRAY_hi": 0.5475557296835656,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "other",
+   "N_est": 958,
+   "n": 100,
+   "TP": 43,
+   "TP_rate": 0.43,
+   "TP_lo": 0.3373313900052838,
+   "TP_hi": 0.5278478830413564,
+   "FP": 27,
+   "FP_rate": 0.27,
+   "FP_lo": 0.1926946091766482,
+   "FP_hi": 0.3643230022623127,
+   "GRAY": 30,
+   "GRAY_rate": 0.3,
+   "GRAY_lo": 0.21894753866228117,
+   "GRAY_hi": 0.39585038432811953,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "python",
+   "N_est": 749,
+   "n": 99,
+   "TP": 12,
+   "TP_rate": 0.12121212121212122,
+   "TP_lo": 0.0707148172409798,
+   "TP_hi": 0.20000831425444618,
+   "FP": 32,
+   "FP_rate": 0.32323232323232326,
+   "FP_lo": 0.23919862826396276,
+   "FP_hi": 0.4204721664339027,
+   "GRAY": 55,
+   "GRAY_rate": 0.5555555555555556,
+   "GRAY_lo": 0.45741965465284107,
+   "GRAY_hi": 0.6495409527278297,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03735453357396229
+  },
+  {
+   "stratum": "text",
+   "N_est": 357,
+   "n": 100,
+   "TP": 35,
+   "TP_rate": 0.35,
+   "TP_lo": 0.2636410465347802,
+   "TP_hi": 0.4474573957080203,
+   "FP": 35,
+   "FP_rate": 0.35,
+   "FP_lo": 0.2636410465347802,
+   "FP_hi": 0.4474573957080203,
+   "GRAY": 30,
+   "GRAY_rate": 0.3,
+   "GRAY_lo": 0.21894753866228117,
+   "GRAY_hi": 0.39585038432811953,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03699480747600191
+  },
+  {
+   "stratum": "powershell",
+   "N_est": 236,
+   "n": 99,
+   "TP": 0,
+   "TP_rate": 0.0,
+   "TP_lo": 0.0,
+   "TP_hi": 0.03735453357396229,
+   "FP": 75,
+   "FP_rate": 0.7575757575757576,
+   "FP_lo": 0.6645700099444053,
+   "FP_hi": 0.8313382606387051,
+   "GRAY": 24,
+   "GRAY_rate": 0.24242424242424243,
+   "GRAY_lo": 0.16866173936129492,
+   "GRAY_hi": 0.3354299900555947,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.03735453357396229
+  },
+  {
+   "stratum": "batch",
+   "N_est": 95,
+   "n": 91,
+   "TP": 0,
+   "TP_rate": 0.0,
+   "TP_lo": 0.0,
+   "TP_hi": 0.04050543221539915,
+   "FP": 76,
+   "FP_rate": 0.8351648351648352,
+   "FP_lo": 0.7456910843906761,
+   "FP_hi": 0.8974865929154849,
+   "GRAY": 15,
+   "GRAY_rate": 0.16483516483516483,
+   "GRAY_lo": 0.10251340708451503,
+   "GRAY_hi": 0.254308915609324,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.04050543221539915
+  },
+  {
+   "stratum": "crx",
+   "N_est": 56,
+   "n": 52,
+   "TP": 1,
+   "TP_rate": 0.019230769230769232,
+   "TP_lo": 0.0034027204090655225,
+   "TP_hi": 0.10120746268024422,
+   "FP": 49,
+   "FP_rate": 0.9423076923076923,
+   "FP_lo": 0.8435724442484082,
+   "FP_hi": 0.9801861873094267,
+   "GRAY": 2,
+   "GRAY_rate": 0.038461538461538464,
+   "GRAY_lo": 0.010611488322077554,
+   "GRAY_hi": 0.12981428744365978,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.06879459041288215
+  },
+  {
+   "stratum": "shell",
+   "N_est": 34,
+   "n": 27,
+   "TP": 3,
+   "TP_rate": 0.1111111111111111,
+   "TP_lo": 0.03851964789498724,
+   "TP_hi": 0.2805818254397295,
+   "FP": 20,
+   "FP_rate": 0.7407407407407407,
+   "FP_lo": 0.553210695973843,
+   "FP_hi": 0.8682979157713322,
+   "GRAY": 4,
+   "GRAY_rate": 0.14814814814814814,
+   "GRAY_lo": 0.059158318596448906,
+   "GRAY_hi": 0.32479063346829484,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 6.938893903907228e-18,
+   "INDET_hi": 0.12455903714463581
+  },
+  {
+   "stratum": "lnk",
+   "N_est": 13,
+   "n": 12,
+   "TP": 3,
+   "TP_rate": 0.25,
+   "TP_lo": 0.08894003962896138,
+   "TP_hi": 0.53231033912066,
+   "FP": 9,
+   "FP_rate": 0.75,
+   "FP_lo": 0.46768966087934005,
+   "FP_hi": 0.9110599603710386,
+   "GRAY": 0,
+   "GRAY_rate": 0.0,
+   "GRAY_lo": 0.0,
+   "GRAY_hi": 0.2425007574992425,
+   "INDET": 0,
+   "INDET_rate": 0.0,
+   "INDET_lo": 0.0,
+   "INDET_hi": 0.2425007574992425
+  }
+ ],
+ "p3_sensitivity": {
+  "n": 79,
+  "label_by_basis": {
+   "contextual": {
+    "benign": 5,
+    "malicious": 50,
+    "pua_grayware": 5
+   },
+   "debil": {
+    "benign": 6,
+    "malicious": 3,
+    "pua_grayware": 3
+   },
+   "directo": {
+    "benign": 1,
+    "malicious": 6,
+    "pua_grayware": 0
+   }
+  },
+  "tp_only_direct": {
+   "estimate": 0.29577740921111884,
+   "lo": 0.2292255025542303,
+   "hi": 0.3623293158680074
+  },
+  "fp_only_direct": {
+   "estimate": 0.4382199327456522,
+   "lo": 0.3669771876239082,
+   "hi": 0.5094626778673962
+  }
+ },
+ "categories": [
+  {
+   "category": "payload_not_visible",
+   "n": 101,
+   "share_fn": 0.30606060606060603,
+   "share_weighted_fn": 0.494289966430565
+  },
+  {
+   "category": "truncated_or_partial",
+   "n": 95,
+   "share_fn": 0.2878787878787879,
+   "share_weighted_fn": 0.24063722773639168
+  },
+  {
+   "category": "verdict_mismatch",
+   "n": 38,
+   "share_fn": 0.11515151515151516,
+   "share_weighted_fn": 0.010472191899305929
+  },
+  {
+   "category": "other",
+   "n": 37,
+   "share_fn": 0.11212121212121212,
+   "share_weighted_fn": 0.021124919947482543
+  },
+  {
+   "category": "binary_superficial",
+   "n": 34,
+   "share_fn": 0.10303030303030303,
+   "share_weighted_fn": 0.12297560225137394
+  },
+  {
+   "category": "capability_underweighted",
+   "n": 9,
+   "share_fn": 0.02727272727272727,
+   "share_weighted_fn": 0.029943992166128267
+  },
+  {
+   "category": "benign_framing",
+   "n": 8,
+   "share_fn": 0.024242424242424242,
+   "share_weighted_fn": 0.0520523806226344
+  },
+  {
+   "category": "obfuscation_missed",
+   "n": 8,
+   "share_fn": 0.024242424242424242,
+   "share_weighted_fn": 0.02850371894611844
+  }
+ ],
+ "by_av": [
+  {
+   "bucket": "10-19",
+   "n": 627,
+   "fn": 96,
+   "fn_rate": 0.15311004784688995,
+   "fn_ci": [
+    0.12704287594196179,
+    0.18340209154274434
+   ],
+   "benign": 379,
+   "benign_rate": 0.6044657097288676
+  },
+  {
+   "bucket": "20-39",
+   "n": 546,
+   "fn": 220,
+   "fn_rate": 0.40293040293040294,
+   "fn_ci": [
+    0.3626047955359119,
+    0.4446124102920938
+   ],
+   "benign": 187,
+   "benign_rate": 0.3424908424908425
+  },
+  {
+   "bucket": "40+",
+   "n": 107,
+   "fn": 73,
+   "fn_rate": 0.6822429906542056,
+   "fn_ci": [
+    0.5890163288906902,
+    0.7628371268515581
+   ],
+   "benign": 27,
+   "benign_rate": 0.2523364485981308
+  }
+ ],
+ "by_threat_category": [
+  {
+   "threat_cat": "trojan",
+   "FP": 477,
+   "GRAY": 198,
+   "TP": 331,
+   "n": 1006
+  },
+  {
+   "threat_cat": "adware",
+   "FP": 32,
+   "GRAY": 28,
+   "TP": 0,
+   "n": 60
+  },
+  {
+   "threat_cat": "virus",
+   "FP": 39,
+   "GRAY": 7,
+   "TP": 14,
+   "n": 60
+  },
+  {
+   "threat_cat": "hacktool",
+   "FP": 6,
+   "GRAY": 43,
+   "TP": 0,
+   "n": 49
+  },
+  {
+   "threat_cat": "miner",
+   "FP": 15,
+   "GRAY": 8,
+   "TP": 12,
+   "n": 35
+  },
+  {
+   "threat_cat": "downloader",
+   "FP": 11,
+   "GRAY": 4,
+   "TP": 15,
+   "n": 30
+  },
+  {
+   "threat_cat": "phishing",
+   "FP": 2,
+   "GRAY": 4,
+   "TP": 11,
+   "n": 17
+  },
+  {
+   "threat_cat": "pua",
+   "FP": 2,
+   "GRAY": 5,
+   "TP": 0,
+   "n": 7
+  },
+  {
+   "threat_cat": "dropper",
+   "FP": 4,
+   "GRAY": 0,
+   "TP": 1,
+   "n": 5
+  },
+  {
+   "threat_cat": "worm",
+   "FP": 0,
+   "GRAY": 0,
+   "TP": 2,
+   "n": 2
+  },
+  {
+   "threat_cat": "banker",
+   "FP": 1,
+   "GRAY": 0,
+   "TP": 0,
+   "n": 1
+  },
+  {
+   "threat_cat": "ransomware",
+   "FP": 0,
+   "GRAY": 0,
+   "TP": 1,
+   "n": 1
+  }
+ ],
+ "generic_label_by_outcome": {
+  "FP": 0.098,
+  "GRAY": 0.161,
+  "TP": 0.09
+ },
+ "ci_text": [
+  {
+   "outcome": "FP",
+   "ci_len": 924.28,
+   "ci_risk_terms": 2.5,
+   "truncated": 0.44
+  },
+  {
+   "outcome": "GRAY",
+   "ci_len": 771.17,
+   "ci_risk_terms": 2.78,
+   "truncated": 0.58
+  },
+  {
+   "outcome": "TP",
+   "ci_len": 663.94,
+   "ci_risk_terms": 2.56,
+   "truncated": 0.1
+  }
+ ],
+ "revised_after_ci": 2,
+ "revised_to": {
+  "benign": 2
+ },
+ "p3": {
+  "malicious": 59,
+  "benign": 12,
+  "pua_grayware": 8
+ },
+ "p4": {
+  "n": 442,
+  "changed": 1,
+  "to": {
+   "dual_use_hacktool": 1
+  }
+ },
+ "n_indet_final": 0
+}
